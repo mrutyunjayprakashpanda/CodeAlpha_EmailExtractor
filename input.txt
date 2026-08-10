@@ -1,0 +1,17 @@
+Hello,
+
+Welcome to the CodeAlpha Python Programming Internship.
+
+For general information, contact:
+[rahul@gmail.com](mailto:rahul@gmail.com)
+
+You can also contact Priya:
+[priya@yahoo.com](mailto:priya@yahoo.com)
+
+Technical support:
+[support@example.com](mailto:support@example.com)
+
+Another contact:
+[developer@gmail.com](mailto:developer@gmail.com)
+
+Thank you.
